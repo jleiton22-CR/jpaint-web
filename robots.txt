@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jpaint.jglapps.com/sitemap.xml
